@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sports Stars Gallery</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f4f8;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #1a73e8;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        h1 {
+            margin: 0;
+            font-size: 2rem;
+        }
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            padding: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .gallery img {
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+            transition: transform 0.3s, box-shadow 0.3s;
+            cursor: pointer;
+        }
+        .gallery img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+        }
+        footer {
+            text-align: center;
+            padding: 15px;
+            background-color: #1a73e8;
+            color: white;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Sports Stars Gallery</h1>
+    </header>
+
+    <div class="gallery">
+        <!-- Virat Kohli -->
+        <img src="https://upload.wikimedia.org/wikipedia/commons/2/25/Virat_Kohli_2018.jpg" alt="Virat Kohli 1">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/0/0c/Virat_Kohli_in_action.jpg" alt="Virat Kohli 2">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/f/f7/Virat_Kohli_2019.jpg" alt="Virat Kohli 3">
+
+        <!-- Lionel Messi -->
+        <img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Lionel_Messi_20180626.jpg" alt="Lionel Messi 1">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/8/86/Lionel_Messi_20180626.jpg" alt="Lionel Messi 2">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/3/3e/Lionel_Messi_2018.jpg" alt="Lionel Messi 3">
+
+        <!-- Cristiano Ronaldo -->
+        <img src="https://upload.wikimedia.org/wikipedia/commons/8/8c/Cristiano_Ronaldo_2018.jpg" alt="Cristiano Ronaldo 1">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/2/25/Cristiano_Ronaldo_2019.jpg" alt="Cristiano Ronaldo 2">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/d/d7/Cristiano_Ronaldo_2017.jpg" alt="Cristiano Ronaldo 3">
+    </div>
+
+    <footer>
+        &copy; 2025 Sports Stars Gallery
+    </footer>
+</body>
+</html>
